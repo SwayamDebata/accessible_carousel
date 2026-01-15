@@ -1,0 +1,110 @@
+:root {
+  --primary-color: #2563eb;
+  --bg-color: #f8fafc;
+  --text-color: #1e293b;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 800px;
+  padding: 2rem;
+}
+
+header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* Carousel Styles */
+.carousel-container {
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1rem;
+  background: white;
+  position: relative;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+.carousel-controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.control-btn {
+  background-color: white;
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.control-btn:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.control-btn:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+/* Slide Styles */
+.slide-item {
+  padding: 2rem;
+  text-align: center;
+  background: #f1f5f9;
+  border-radius: 8px;
+  min-height: 200px;
+  display: flex !important; /* Slick overrides display */
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid transparent;
+}
+
+.slide-item:focus-within {
+  border-color: var(--primary-color);
+}
+
+/* Fix helper layout for slick */
+.slick-track {
+  display: flex !important;
+}
+
+.slick-slide {
+  height: auto;
+  padding: 0 10px; /* Gap between slides */
+}
+
+h2 {
+  margin-top: 0;
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.25rem 0.5rem;
+}
+
+a:focus {
+  outline: 3px solid #93c5fd;
+  border-radius: 4px;
+}
